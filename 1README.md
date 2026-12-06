@@ -1,6 +1,6 @@
 <!-- Banner Principal -->
 <div align="center">
-  <img src="banner-worick.jpg" alt="Worick B. - Making Sexy Applications" width="100%" />
+  <img src="banner-worick.jpg" alt="Worick B. - Making Sexy Applications" width="75%" />
 </div>
 
 <br />
